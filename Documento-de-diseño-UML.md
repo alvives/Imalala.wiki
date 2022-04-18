@@ -1,7 +1,7 @@
 ## 1. Arquitectura
 ## 2. Diagrama de dominio
 
-![](https://github.com/alvives/Imalala/blob/b00042b56c38a67ec4f494a578ac6c0d3479236a/Diagrama.PNG)
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20dominio.PNG)
 
 Diagrama de clases de todo el sistema
 
@@ -19,29 +19,51 @@ El transporte puede ser tanto en avión, como en barco.
 
 **3.1.1 Iniciar sesión**
 
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Iniciar%20sesi%C3%B3n.png)
+
 **3.1.2 Registrar usuario**
+
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Registrar%20usuario.png)
 
 **3.1.3 Modificar información de usuario**
 
+https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Modificar%20informaci%C3%B3n%20usuario.png
+
 **3.1.3 Dar de baja al usuario**
+
+![]( https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Dar%20de%20baja%20al%20usuario.png)
 
 ### 3.2 Gestión de transportes
 
 **3.2.1 Añadir transporte.**
 
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/A%C3%B1adir%20transporte.png)
+
 **3.2.2 Modificar transporte**
 
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Modificar%20transporte.png)
+
 **3.2.3 Dar de baja transporte**
+
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Dar%20de%20baja%20transporte.png)
 
 ### 3.3 Gestión de viajes
 
 **3.3.1 Diseñar viaje**
 
+![](  https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Dise%C3%B1ar%20viaje.png)
+
 **3.3.2 Modificar viaje**
+
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Modificar%20viaje.png)
 
 **3.3.3 Eliminar viaje**
 
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Eliminar%20viaje.png)
+
 **3.3.4 Consultar viaje**
+
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Consultar%20viaje.png)
 
 
 
