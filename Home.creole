@@ -7,3 +7,5 @@ Los miembros que forman nuestro equipo son:
 Alonso Vives\\Rouyi Wang\\Isabella Romano\\Jing Sun\\Chaoran Zheng\\Xinxiang Zhu\\Sishi Chen\\David Rodríguez\\Pablo Matarranz
 
 Nuestro proyecto consiste en la gestión de una agencia de viajes de forma básica y sencilla.
+
+Vamos a trabajar por el método Scrum y en la wiki están incluidas los documento Scrum y de diseño UML del proyecto.
