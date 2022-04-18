@@ -1,5 +1,3 @@
-# DOCUMENTO SCRUM 
-
 ## 1. ESTRUCTURA Y FUNCIONAMIENTO DEL EQUIPO SCRUM
 
 El equipo scrum consta de tres roles: el equipo scrum, el product owner y el scrum master. En este proyecto, el equipo de scrum está compuesto por los 9 miembros del grupo, que se encargan de entregar y desarrollar un incremento del producto utilizable al final de cada sprint a partir de los elementos del Product Backlog seleccionados durante el Sprint Planning. Es un equipo autogestionado para cumplir los objetivos del sprint y multifuncional que cuenta con todas las habilidades necesarias.
