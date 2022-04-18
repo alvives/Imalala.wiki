@@ -1,0 +1,9 @@
+===Welcome to the Imalala wiki!
+
+Somos un grupo de 9 estudiantes de la Universidad Complutense de Madrid y estamos trabajando en un proyecto de clase.
+
+Los miembros que forman nuestro equipo son:
+
+Alonso Vives\\Rouyi Wang\\Isabella Romano\\Jing Sun\\Chaoran Zheng\\Xinxiang Zhu\\Sishi Chen\\David Rodríguez\\Pablo Matarranz
+
+Nuestro proyecto consiste en la gestión de una agencia de viajes de forma básica y sencilla.
