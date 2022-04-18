@@ -1,5 +1,5 @@
-## 1. Arquitectura
-## 2. Diagrama de dominio
+## 1. ARQUITECTURA
+## 2. DIAGRAMA DE DOMINIO
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20dominio.PNG)
 
@@ -13,7 +13,7 @@ Cada viaje cuenta con, al menos, un medio de transporte y un alojamiento.
 
 El transporte puede ser tanto en avión, como en barco.
 
-## 3. Diagramas de secuencia de las Historias de Usuario
+## 3. DIAGRAMA DE SECUENCIAS DE LAS HISTORIAS DE USUARIO
 
 ### 3.1 Gestión de usuarios
 
