@@ -1,0 +1,9 @@
+== 1. Arquitectura
+== 2. Diagrama de dominio (Diagrama de clases de todo el sistema)
+.A mountain sunset
+[#img-sunset]
+[caption="Figure 1: ",link=https://www.flickr.com/photos/javh/5448336655]
+image::sunset.jpg[Sunset,200,100]
+
+
+
