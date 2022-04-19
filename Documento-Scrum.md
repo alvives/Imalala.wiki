@@ -35,40 +35,47 @@ Las historias de usuario que se plantean son las siguientes:
 
 ## 3. SPRINT REVIEWS
 
+Sprint 2 29/03/22
+
 Nos hemos dado cuenta de que es necesario el subsistema reservas con sus principales historias de usuario: crear, cancelar y consultar reserva.
-Se hace al final del sprint. El resultado de la Sprint Review es un Product Backlog revisado que define los elementos posibles para el siguiente Sprint.
+Se hace al final del sprint.
+Nos gustaría terminar los diagramas de secuencia de las historias de usuario restantes, avanzar con el código implementado una interfaz gráfica y nuevas clases con sus respectivos métodos y atributos. Añadir un modelo vista controlador en el código.
+
+Sprint 3 19/04/22
+
+Tenemos que añadir un nuevo patrón de diseño y terminar de implementar el patrón observer y su respectiva documentación. Terminar todas las funcionalidades del gestor.
+Cambiar el repositorio GitHub a privado.
+Acabar tanto el documento uml, como el documento scrum.
 
 ## 4. SPRINT RETROSPECTIVES
 
-Nos gustaría terminar los diagramas de secuencia de las historias de usuario restantes, avanzar con el código implementado una interfaz gráfica y nuevas clases con sus respectivos métodos y atributos. Añadir un modelo vista controlador en el código.
-Se hace después del sprint review. Es simplemente decir qué nos gustaría: comenzar, continuar o dejar de hacer.
+Debemos de realizar más reuniones, para que todo el equipo sepa exactamente lo que tiene que hacer en cada momento y así avanzar de forma más eficiente y ser más productivos.
 
 ## 5. SPRINT PLANNINGS
 
-Lo hacemos después de los backlogs, para planificar cómo cumpliremos el sprint backlog
+Sprint 2 29/03/22
+
 Vamos a trabajar durante el fin de semana el contenido del documento UML, con el fin de que la profesora nos dé el visto bueno el martes, y, de esta forma, tener unos cimientos sólidos sobre los que implementar el código a partir del siguiente sprint.
+
+Sprint 3 19/04/22
+
+Empezaremos por terminar el código (la parte del gestor), así como implementar los dos patrones de diseño que debemos añadir (el observer y otro que aún tenemos que decidir).
+Una vez tengamos el código terminado, completaremos los documentos UML y de diseño.
 
 ## 6. PRODUCT BACKLOG
 
-Es una lista ordenada de todo lo conocido que podría ser necesario en el producto.
 https://miro.com/app/board/uXjVOIh98J4=/?invite_link_id=841647936847
 
 ## 7. SPRINT BACKLOG
 
-Es el conjunto de los elementos del Product Backlog seleccionados para el Sprint
+Sprint 2 29/03/22
+
 De momento nos vamos a centrar en desarrollar el documento UML (principalmente, la gestión de viajes), para tener claro el fin del proyecto antes de empezar a desarrollar código.
+
+Sprint 3 19/04/22
+
+Vamos a avanzar en el código todo lo que podamos, hasta dejarlo casi terminado. Por lo que nos centraremos en el MVC y en la interfaz del mismo, así como en sus funcionalidades.
 
 ## 8.DESCRIPCIÓN TRABAJO DE LOS MIEMBRO DEL EQUIPO
 
-Diagramas de secuencia:
-
-Alonso Vives: Eliminar viaje.
-Rouyi Wang: Modificar viaje.
-Isabella Romano: Consultar viaje.
-Jing Sun: Registrar usuario.
-Chaoran Zheng: Modificar usuario.
-Xinxiang Zhu: Dar de baja usuario.
-Sishi Chen: Añadir transporte.
-David Rodríguez: Modificar transporte.
-Pablo Matarranz: Dar de baja transporte.
-
+Como en este sprint  nos hemos centrado en el código, hemos ido haciendo diferentes commits en GitHub, con los cambios y nuevas funcionalidades que íbamos implementando en el código del programa.
