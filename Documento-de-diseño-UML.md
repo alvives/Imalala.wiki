@@ -1,4 +1,7 @@
 ## 1. ARQUITECTURA
+
+Al implementar el MVC en nuestro
+
 ## 2. DIAGRAMA DE DOMINIO
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20dominio.PNG)
