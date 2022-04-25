@@ -33,6 +33,9 @@ Las historias de usuario que se plantean son las siguientes:
 -	Cancelar viaje.
 -	Consultar viaje
 
+-	Realizar reserva.
+-	Consultar mis reservas.
+-	Cancelar reserva.
 ## 3. SPRINT REVIEWS
 
 Sprint 2 29/03/22
