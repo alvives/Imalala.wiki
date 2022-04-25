@@ -1,6 +1,7 @@
 ## 1. ARQUITECTURA
 
-Al implementar el MVC en nuestro
+Para implementar el MVC en nuestro proyecto, hemos añadido tres nuevos tipos de clases: un modelo, en el que tenemos como atributos las clases que hemos creado para el programa; un controlador en el que se incluye el modelo creado, junto con todas las vistas que muestran las opciones que el usuario puede realizar. En cuanto al tipo de MVC que hemos implementado, hemos utilizado la variante activa ya que el programa responde a las entradas del usuario que se puedan producir durante la ejecución del programa, modificando las vistas correspondientes.
+
 
 ## 2. DIAGRAMA DE DOMINIO
 
@@ -12,7 +13,7 @@ Todo cliente tiene unos datos personales. No puede haber datos personales sin cl
 
 La reserva se realiza mediante un cliente que elige uno de los viajes diseñados por el gestor.
 
-Cada viaje cuenta con, al menos, un medio de transporte y un alojamiento.
+Cada viaje cuenta con dos medios de transporte y con un alojamiento.
 
 El transporte puede ser tanto en avión, como en barco.
 
