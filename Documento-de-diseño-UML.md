@@ -2,6 +2,7 @@
 
 Para implementar el MVC en nuestro proyecto, hemos añadido tres nuevos tipos de clases: un modelo, en el que tenemos como atributos las clases que hemos creado para el programa; un controlador en el que se incluye el modelo creado, junto con todas las vistas que muestran las opciones que el usuario puede realizar. En cuanto al tipo de MVC que hemos implementado, hemos utilizado la variante activa ya que el programa responde a las entradas del usuario que se puedan producir durante la ejecución del programa, modificando las vistas correspondientes.
 
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/mvc.png)
 
 ## 2. DIAGRAMA DE DOMINIO
 
