@@ -32,7 +32,7 @@ El transporte puede ser tanto en avión, como en barco.
 
 **3.1.3 Modificar información de usuario**
 
-https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Modificar%20informaci%C3%B3n%20usuario.png
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Modificar%20informaci%C3%B3n%20usuario.png)
 
 **3.1.3 Dar de baja al usuario**
 
