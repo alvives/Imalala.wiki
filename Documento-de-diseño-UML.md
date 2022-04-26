@@ -4,6 +4,8 @@ Para implementar el MVC en nuestro proyecto, hemos añadido tres nuevos tipos de
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/mvc.png)
 
+En cuanto a la estructura del programa, dentro del model tenemos los siguientes atributos: una lista de usuarios en la que nada más ejecutar el programa se cargan los datos de nuestra base de datos (en txt), en esta lista guardamos información de los usuarios que se hayan registrado en el sistema, también tenemos una lista de transportes y de alojamientos mediante las cuales el gestor podrá crear viajes seleccionando dos transportes y un alojamiento, una lista de viajes, donde se guardan los datos de los viajes que han sido creados, y por último, tenemos una lista de reservas, donde se guarda el identificador del usuario y del viaje que ha sido reservado por ese usuario.
+
 ## 2. DIAGRAMA DE DOMINIO
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20dominio.PNG)
