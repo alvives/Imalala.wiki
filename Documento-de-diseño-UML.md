@@ -76,10 +76,17 @@ El transporte puede ser tanto en avión, como en barco.
 
 **3.4.1 Reservar viaje**
 
-**3.4.2 Eliminar reservas**
+**3.4.2 Eliminar reserva**
 
 **3.4.3 Consultar reservas**
 
+### 3.5 Gestión de alojamientos
+
+**3.5.1 Añadir alojamiento**
+
+**3.5.2 Eliminar alojamiento**
+
+**3.5.3 Modificar alojamiento**
 
 ## 4. DIAGRAMAS DE CLASES DE LOS SUBSISTEMAS
 
