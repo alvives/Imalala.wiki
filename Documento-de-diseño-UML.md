@@ -36,7 +36,7 @@ El transporte puede ser tanto en avión, como en barco.
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Modificar%20informaci%C3%B3n%20usuario.png)
 
-**3.1.3 Dar de baja al usuario**
+**3.1.4 Dar de baja al usuario**
 
 ![]( https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Dar%20de%20baja%20al%20usuario.png)
 
@@ -71,6 +71,15 @@ El transporte puede ser tanto en avión, como en barco.
 **3.3.4 Consultar viaje**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Consultar%20viaje.png)
+
+### 3.4 Gestión de reservas
+
+**3.4.1 Reservar viaje**
+
+**3.4.2 Eliminar reservas**
+
+**3.4.3 Consultar reservas**
+
 
 ## 4. DIAGRAMAS DE CLASES DE LOS SUBSISTEMAS
 
