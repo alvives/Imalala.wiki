@@ -20,7 +20,7 @@ Cada viaje cuenta con dos medios de transporte y con un alojamiento.
 
 El transporte puede ser tanto en avión, como en barco.
 
-## 3. DIAGRAMA DE SECUENCIAS DE LAS HISTORIAS DE USUARIO
+## 3. DIAGRAMAS DE SECUENCIAS DE LAS HISTORIAS DE USUARIO
 
 ### 3.1 Gestión de usuarios
 
