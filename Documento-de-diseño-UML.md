@@ -76,17 +76,29 @@ El transporte puede ser tanto en avión, como en barco.
 
 **3.4.1 Reservar viaje**
 
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Reservar%20viaje.png)
+
 **3.4.2 Eliminar reserva**
 
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Cancelar%20reserva.png)
+
 **3.4.3 Consultar reservas**
+
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Consultar%20reservas.png)
 
 ### 3.5 Gestión de alojamientos
 
 **3.5.1 Añadir alojamiento**
 
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/DiagramaSecuenciaAnadirAlojamiento%20-%20DSecAnadirAlojamiento.png)
+
 **3.5.2 Eliminar alojamiento**
 
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/DiagramaEliminarAnadirAlojamiento%20-%20DSecEliminarAlojamiento.png)
+
 **3.5.3 Modificar alojamiento**
+
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/DiagramaSecuenciaModificarAlojamiento%20-%20DSecModificarAlojamiento.png)
 
 ## 4. DIAGRAMAS DE CLASES DE LOS SUBSISTEMAS
 
