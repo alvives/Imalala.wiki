@@ -8,7 +8,7 @@ En cuanto a la estructura del programa, dentro del model tenemos los siguientes 
 
 ## 2. DIAGRAMA DE DOMINIO
 
-![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20dominio.PNG)
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20dominio.png)
 
 Diagrama de clases de todo el sistema
 
