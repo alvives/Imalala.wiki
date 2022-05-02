@@ -72,6 +72,10 @@ Dada una lista de transportes, te permite seleccionar el que queremos suprimir y
 
 ### 3.3 Gestión de alojamientos
 
+Al igual que en la gestión de transportes, la gestión de alojamientos también es tarea del gestor y por lo tanto, solo podrá tener acceso a estas funciones si se inicia sesión como tal. Estas funciones te permiten añadir, modificar o eliminar alojamientos de la lista de alojamientos.
+
+**3.3.1 Añadir alojamiento
+
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/DiagramaSecuenciaAnadirAlojamiento%20-%20DSecAnadirAlojamiento.png)
 
 -------------------------------------HACER DESCRIPCIÓN-----------------------------------
