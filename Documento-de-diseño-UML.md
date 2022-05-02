@@ -170,9 +170,11 @@ Una reserva tiene un único id, el usuario que la realizó, el viaje al que est�
 
 ### 5.1 Patrón Observer
 
--------------------------------------INSERTAR DIAGRAMA (Lo está haciendo Alonso)-----------------------------------
+![](https://github.com/alvives/Imalala/blob/main/Patrones%20de%20dise%C3%B1o/Patr%C3%B3n%20Observer.png)
 
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
+Para implementar el patrón observer, hemos creado una interfaz Observable y Observer (observador). La interfaz Observable la implementa el modelo, el cual contiene un array de observadores, que son las clases gestión alojamientos, gestión viajes, gestión transportes y gestión reservas (view 1). 
+
+Entonces, cada vez que ocurra un cambio que afecta al modelo, el modelo lo notifica a los observadores, y estos ejecutaran el dataUpdate actualizando los correspondientes cambio de forma simultánea en las vistas.
 
 ### 5.2 Patrón Estrategia
 
