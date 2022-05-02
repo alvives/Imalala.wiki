@@ -28,6 +28,8 @@ El transporte puede ser tanto en avión, como en barco.
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Iniciar%20sesi%C3%B3n.png)
 
+Para realizar el inicio de sesión en nuestro programa, comprobamos que el id de usuario y la contraseña que han sido introducidas se encuentren en la lista de usuarios del modelo, en caso afirmativo, el usuario consigue iniciar sesión con su cuenta, si no aparece ese id con esa contraseña en la lista de usuarios, mostramos un mensaje de error al intentar iniciar sesión.
+
 **3.1.2 Registrar usuario**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Registrar%20usuario.png)
