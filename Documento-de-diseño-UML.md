@@ -98,7 +98,7 @@ Si lo desea, el gestor puede modificar la información de algunos datos de los a
 
 ![](  https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Dise%C3%B1ar%20viaje.png)
 
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
+
 
 **3.4.2 Modificar viaje**
 
