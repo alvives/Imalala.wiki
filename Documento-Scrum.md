@@ -8,13 +8,14 @@ Por una parte, el product owner es el responsable de maximizar el valor del prod
 
 El scrum master es el responsable de que el Scrum se utilice correctamente, gestionando el proceso Scrum y eliminando los obstáculos que puedan surgir protegiendo al equipo scrum de las influencias externas. Para el proyecto, esta función la llevarán a cabo todos los miembros del grupo junto a la profesora de la materia que nos guiará en el proceso. Cada uno de los participantes tomarán la responsabilidad de garantizar que se cumplan los principios, aspectos y procesos de la metodología scrum y que el proyecto se lleve a cabo de forma apropiada y según lo previsto y planificado.
 
-El equipo trabajará conjuntamente tanto de forma presencial como online. El lugar de trabajo será el laboratorio de la facultad en caso presencial, todos los martes, y en el caso de no poder terminar los objetivos planteados para el siguiente sprint, pues nos reuniremos de forma online a través del uso de google meet. Los sprint se realizan cada 15 días, siendo la entrega del primer sprint el 15 de marzo del 2022. 
+El equipo trabajará conjuntamente tanto de forma presencial como online. El lugar de trabajo será el laboratorio de la facultad en caso presencial, todos los martes, y en el caso de no poder terminar los objetivos planteados para el siguiente sprint, pues nos reuniremos de forma online a través del uso de Google Meet. Los sprint se realizan cada 15 días, siendo la entrega del primer sprint el 15 de marzo del 2022 y el sprint final el 3 de mayo. 
 
-La forma de comunicación será la aplicación whatsapp, donde fijamos las reuniones y negociamos o damos la opinión acerca del proyecto.
+La forma de comunicación será la aplicación Whatsapp, donde fijamos las reuniones y negociamos o damos la opinión acerca del proyecto.
 
 ## 2. HISTORIAS DE USUARIO
 
 Las historias de usuario que se plantean son las siguientes:
+
 -	Iniciar sesión.
 -	Registrar usuario.
 -	Modificar información de usuario.
@@ -47,13 +48,15 @@ Nos gustaría terminar los diagramas de secuencia de las historias de usuario re
 
 Sprint 3 19/04/22
 
-Tenemos que añadir un nuevo patrón de diseño y terminar de implementar el patrón observer y su respectiva documentación. Terminar todas las funcionalidades del gestor.
+Tenemos que añadir un nuevo patrón de diseño y terminar de implementar el patrón Observer y su respectiva documentación. Terminar todas las funcionalidades del gestor.
 Cambiar el repositorio GitHub a privado.
-Acabar tanto el documento uml, como el documento scrum.
+Acabar tanto el documento UML, como el documento Scrum.
 
 Sprint FINAL 03/05/22
 
 A medida que hemos ido realizando sprints, hemos mejorado la forma del proyecto, ya que tratábamos de superar los problemas que nos surgían al intentar implementar en código lo que habíamos estado diseñando anteriormente.
+Hemos dejado finalmente el repositorio GitHub en público pues si lo cambiábamos a privado la Wiki, donde están los documentos Scrum y diseño UML del proyecto, dejaban de ser visibles.
+El nuevo patrón de diseño que hemos incluido finalmente ha sido el de Strategy.
 
 ## 4. SPRINT RETROSPECTIVES
 
@@ -79,6 +82,10 @@ Al ser la última entrega no hay más sprint plannings que realizar.
 En un comienzo no sabíamos si introducir las historias de usuario relacionadas con gestión de transportes y alojamientos en nuestro modelo, pero al final entendimos que introducirlas era una buena idea, ya que si no las hubiéramos introducido, la aplicación no estaría completa. Otra duda nos surgió en el segundo sprint, ya que nos dimos cuenta de que no habíamos incluido las historias de usuario relacionadas con la gestión de reservas, por lo que a la hora de hacer el código vimos que esto era necesario para poder realizar la aplicación. El resto de historias de usuario las incluimos desde el primer sprint y no las hemos modificado.
 
 https://miro.com/app/board/uXjVOIh98J4=/?invite_link_id=841647936847
+
+También hemos asignado a cada historia de usuario una dificultad y una prioridad entre todos. Esta información se encuentra en las TARJETAS DE HISTORIAS DE USUARIO
+
+https://github.com/alvives/Imalala/blob/main/TARJETAS%20HISTORIAS%20DE%20USUARIO.xlsx
 
 ## 7. SPRINT BACKLOG
 
