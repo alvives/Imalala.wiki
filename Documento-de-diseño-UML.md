@@ -94,29 +94,32 @@ Si lo desea, el gestor puede modificar la información de algunos datos de los a
 
 ### 3.4 Gestión de viajes
 
+La gestión de los viajes es tarea del gestor y es una tarea fundamental en nuestra aplicación ya que vincula los alojamientos y las reservas antes creados. Para acceder a las funciones de la gestión de viajes (diseñar viaje, modificar, eliminar o consultar) es necesario que se inicie sesión como gestor. 
+
 **3.4.1 Diseñar viaje**
 
 ![](  https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Dise%C3%B1ar%20viaje.png)
 
+La función de diseñar viaje le permite al gestor crear un nuevo viaje proporcionando un id, eligiendo el alojamiento de los que hay disponibles, el transporte de ida y de vuelta, la capacidad y por supuesto, el precio. Si se deja algún campo vacío o el precio no se introduce en el formato correcto (sólo números), el sistema le notificará con un mensaje de error.
 
 
 **3.4.2 Modificar viaje**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Modificar%20viaje.png)
 
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
+Una vez creados los viajes, es posible modificar algunos datos. Para ello, se debe introducir el id del viaje que deseamos y seleccionamos de los alojamientos y transportes existentes los que queremos modificar. Para guardar los cambios es necesario pulsar el botón de 
 
 **3.4.3 Eliminar viaje**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Eliminar%20viaje.png)
 
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
+Dada una lista de viajes, te permite seleccionar el que queremos suprimir y se elimina de la lista. Puedes seleccionarlo en la propia tabla pulsando sobre él o bien, seleccionando el viaje que se desea suprimir en el desplegable. Para eliminarlo definitivamente, hay que pulsar el botón "Eliminar", y en caso contrario, el botón "Atrás" para volver al menú de gestión de viajes. 
 
 **3.4.4 Consultar viaje**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Consultar%20viaje.png)
 
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
+Te proporciona una lista dada de viajes para consultar cuántos hay y los datos de cada uno.
 
 ### 3.5 Gestión de reservas
 
