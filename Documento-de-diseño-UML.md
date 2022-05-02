@@ -127,19 +127,19 @@ Te proporciona una lista dada de viajes para consultar cuántos hay y los datos 
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Reservar%20viaje.png)
 
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
+Como usuario, se puede reservar un nuevo viaje. Antes, tendrá que elegir entre viajes Low-Cost o viajes VIP, dependiendo del precio que quiera pagar. Según la opción elegida, se le proporciona una lista de viajes acorde con las características. Para reservarlo puede pulsar sobre el deseado en la tabla o bien elegirlo del desplegable situado más abajo. Para que se guarde la elección es necesario pulsar el botón "Reservar viaje".
 
 **3.5.2 Eliminar reserva**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Cancelar%20reserva.png)
 
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
+Dada una lista de reservas elegidas por el usuario, te permite seleccionar el que queremos suprimir y se elimina de la lista. Puedes seleccionarlo en la propia tabla pulsando sobre él o bien, seleccionando la reserva que se desea suprimir en el desplegable. Para eliminarla definitivamente, hay que pulsar el botón "Eliminar", y en caso contrario, el botón "Atrás" para volver al menú del usuario. 
 
 **3.5.3 Consultar reservas**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Consultar%20reservas.png)
 
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
+Te proporciona una lista dada de las reservas del cliente con el que hemos iniciado sesión, para consultar cuántos tiene y los datos de cada uno.
 
 ## 4. DIAGRAMAS DE CLASES DE LOS SUBSISTEMAS
 
