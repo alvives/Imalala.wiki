@@ -136,31 +136,31 @@ Para registrarse, al pulsar el botón "Registrarse", el usuario tendrá que intr
 
 ## 4. DIAGRAMAS DE CLASES DE LOS SUBSISTEMAS
 
-**4.1 Gestión usuarios**
+### 4.1 Gestión usuarios
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20clases/DC%20-%20Gesti%C3%B3n%20usuarios.png)
 
 Para la gestión de los usuarios tenemos el usuario con sus datos personales, en el que se guarda su información privada con los métodos correspondientes para obtener esos datos y modificarlos, y operaciones propias que puede realizar el usuario. Cada usuario pertenece a una lista de usuarios en el que se guardan todos los usuarios registrados en un arrayList y con sus métodos respectivos para la gestión de los usuarios.
 
-**4.2 Gestión transportes**
+### 4.2 Gestión transportes
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20clases/DC%20-%20Gesti%C3%B3n%20transportes.png)
 
 Para la gestión de los transportes, tenemos el avión y el barco que heredan de la clase abstracta transporte. Los transportes tienen un id único y una capacidad determinada y dependiendo de su tipo, puede ser un avión o un barco. Cada transporte pertenece a una lista de transportes donde se almacenan todos los transportes que hay en un arrayList, con los métodos correspondientes que permiten realizar acciones sobre la lista y gestionarlo.
 
-**4.3 Gestión alojamientos**
+### 4.3 Gestión alojamientos
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20clases/DC%20-%20Gesti%C3%B3n%20alojamientos.png)
 
 Para la gestión de los alojamientos, cada alojamiento tiene un id único, una capacidad, la ciudad en la que están, la dirección y el nombre y los métodos para obtener y modificar esta información. Cada alojamiento pertenece a una lista de alojamientos en el que están todos los alojamientos dados de alta en el sistema, y esta lista tiene los métodos necesarios para realizar acciones de gestión.
 
-**4.4 Gestión viajes**
+### 4.4 Gestión viajes
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20clases/DC%20-%20Gesti%C3%B3n%20viajes.png)
 
 En un viaje intervienen el alojamiento (uno), el transporte de ida (uno) y el de vuelta (uno),  las reservas disponibles, el precio del viaje y su id (único). Un viaje puede eliminar reservas si el cliente cancela su reserva y añadir reserva si el cliente realiza una reserva. Cada viaje pertenece a una lista de viajes en que se guardan todos los viajes creados por el gestor en un arrayList, con los métodos propios para llevar a cabo acciones sobre la lista y gestionar los viajes.
 
-**4.5 Gestión reservas**
+### 4.5 Gestión reservas
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20clases/DC%20-%20Gesti%C3%B3n%20reservas.png)
 
@@ -168,22 +168,22 @@ Una reserva tiene un único id, el usuario que la realizó, el viaje al que est�
 
 ## 5. PATRONES DE DISEÑO IMPLEMENTADOS
 
-**5.1 Patrón Observer**
+### 5.1 Patrón Observer
 
 -------------------------------------INSERTAR DIAGRAMA (Lo está haciendo Alonso)-----------------------------------
 
 -------------------------------------HACER DESCRIPCIÓN-----------------------------------
 
-**5.2 Patrón Estrategia**
+### 5.2 Patrón Estrategia
 
 ![](https://github.com/alvives/Imalala/blob/main/Patrones%20de%20dise%C3%B1o/Patr%C3%B3n%20estrategia.png)
 
 Para implementar el patrón estrategia, hemos añadido una interfaz EstrategiaPrecios, la cual tiene un método que devuelve un listado de viajes. Hay dos clases que implementan esta interfaz: EstrategiaPreciosCaros y EstrategiaPreciosBaratos. Por tanto en el momento en el que el usuario decide hacer una reserva, debe elegir entre viajes low-cost o VIP, en función de su elección se crea una de las dos anteriores clases, ejecutando posteriormente su método mostrar viajes y mostrando al usuario los viajes acordes a su elección.
 
-**5.3 Patrón Singleton**
+### 5.3 Patrón Singleton
 
--------------------------------------INSERTAR DIAGRAMA (Lo está haciendo Teresa)-----------------------------------
+![](https://github.com/alvives/Imalala/blob/main/Patrones%20de%20dise%C3%B1o/Patr%C3%B3n%20Singelton.png)
 
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
+Hemos implementados el patrón singleton sobre el Gestor, que es el que se encarga de gestionar los viajes, los transportes y los alojamientos. Con esto limitamos que sólo haya una única cuenta gestor en nuestro proyecto que pueda realizar estas acciones y no múltiples cuentas de gestor pues esto podría ocasionar problemas.
 
 
