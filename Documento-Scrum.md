@@ -76,7 +76,7 @@ Al ser la última entrega no hay más sprint plannings que realizar.
 
 ## 6. PRODUCT BACKLOG
 
-----------------------EXPLICAR CÓMO HAN IDO CAMBIANDO LAS HISTORIAS DE USUARIO DEL PROYECTO (LAS QUE HEMOS METIDO,ELIMINADO...)-----------
+En un comienzo no sabíamos si introducir las historias de usuario relacionadas con gestión de transportes y alojamientos en nuestro modelo, pero al final entendimos que introducirlas era una buena idea, ya que si no las hubiéramos introducido, la aplicación no estaría completa. Otra duda nos surgió en el segundo sprint, ya que nos dimos cuenta de que no habíamos incluido las historias de usuario relacionadas con la gestión de reservas, por lo que a la hora de hacer el código vimos que esto era necesario para poder realizar la aplicación. El resto de historias de usuario las incluimos desde el primer sprint y no las hemos modificado.
 
 https://miro.com/app/board/uXjVOIh98J4=/?invite_link_id=841647936847
 
