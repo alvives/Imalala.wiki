@@ -170,7 +170,7 @@ Una reserva tiene un único id, el usuario que la realizó, el viaje al que est�
 
 **5.1 Patrón Observer**
 
--------------------------------------INSERTAR DIAGRAMA-----------------------------------
+-------------------------------------INSERTAR DIAGRAMA (Lo está haciendo Alonso)-----------------------------------
 
 -------------------------------------HACER DESCRIPCIÓN-----------------------------------
 
@@ -182,7 +182,7 @@ Para implementar el patrón estrategia, hemos añadido una interfaz EstrategiaPr
 
 **5.3 Patrón Singleton**
 
--------------------------------------INSERTAR DIAGRAMA-----------------------------------
+-------------------------------------INSERTAR DIAGRAMA (Lo está haciendo Teresa)-----------------------------------
 
 -------------------------------------HACER DESCRIPCIÓN-----------------------------------
 
