@@ -132,6 +132,19 @@ En un viaje intervienen el alojamiento (uno), el transporte de ida (uno) y el de
 
 Una reserva tiene un único id, el usuario que la realizó, el viaje al que está asociado y si se puede cancelar. Cada reserva se almacena en una lista de reservas el cual puede realizar una serie de métodos para gestionar las reservas.
 
+## 5. PATRONES DE DISEÑO IMPLEMENTADOS
+
+**5.1 Patrón Observer**
+
+
+
+**5.2 Patrón Estrategia**
+
+![](https://github.com/alvives/Imalala/blob/main/Patrones%20de%20dise%C3%B1o/Patr%C3%B3n%20estrategia.png)
+
+Para implementar el patrón estrategia, hemos añadido una interfaz EstrategiaPrecios, la cual tiene un método que devuelve un listado de viajes. Hay dos clases que implementan esta interfaz: EstrategiaPreciosCaros y EstrategiaPreciosBaratos. Por tanto en el momento en el que el usuario decide hacer una reserva, debe elegir entre viajes low-cost o VIP, en función de su elección se crea una de las dos anteriores clases, ejecutando posteriormente su método mostrar viajes y mostrando al usuario los viajes acordes a su elección.
+
+**5.3 Patrón Singleton**
 
 
 
