@@ -68,69 +68,69 @@ Para registrarse, al pulsar el botón "Registrarse", el usuario tendrá que intr
 
 -------------------------------------HACER DESCRIPCIÓN-----------------------------------
 
-### 3.3 Gestión de viajes
+### 3.3 Gestión de alojamientos
 
-**3.3.1 Diseñar viaje**
-
-![](  https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Dise%C3%B1ar%20viaje.png)
-
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
-
-**3.3.2 Modificar viaje**
-
-![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Modificar%20viaje.png)
-
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
-
-**3.3.3 Eliminar viaje**
-
-![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Eliminar%20viaje.png)
-
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
-
-**3.3.4 Consultar viaje**
-
-![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Consultar%20viaje.png)
-
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
-
-### 3.4 Gestión de reservas
-
-**3.4.1 Reservar viaje**
-
-![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Reservar%20viaje.png)
-
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
-
-**3.4.2 Eliminar reserva**
-
-![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Cancelar%20reserva.png)
-
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
-
-**3.4.3 Consultar reservas**
-
-![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Consultar%20reservas.png)
-
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
-
-### 3.5 Gestión de alojamientos
-
-**3.5.1 Añadir alojamiento**
+**3.3.1 Añadir alojamiento**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/DiagramaSecuenciaAnadirAlojamiento%20-%20DSecAnadirAlojamiento.png)
 
 -------------------------------------HACER DESCRIPCIÓN-----------------------------------
 
-**3.5.2 Eliminar alojamiento**
+**3.3.2 Eliminar alojamiento**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/DiagramaEliminarAnadirAlojamiento%20-%20DSecEliminarAlojamiento.png)
 
 -------------------------------------HACER DESCRIPCIÓN-----------------------------------
 
-**3.5.3 Modificar alojamiento**
+**3.3.3 Modificar alojamiento**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/DiagramaSecuenciaModificarAlojamiento%20-%20DSecModificarAlojamiento.png)
+
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
+
+### 3.4 Gestión de viajes
+
+**3.4.1 Diseñar viaje**
+
+![](  https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Dise%C3%B1ar%20viaje.png)
+
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
+
+**3.4.2 Modificar viaje**
+
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Modificar%20viaje.png)
+
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
+
+**3.4.3 Eliminar viaje**
+
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Eliminar%20viaje.png)
+
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
+
+**3.4.4 Consultar viaje**
+
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Consultar%20viaje.png)
+
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
+
+### 3.5 Gestión de reservas
+
+**3.5.1 Reservar viaje**
+
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Reservar%20viaje.png)
+
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
+
+**3.5.2 Eliminar reserva**
+
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Cancelar%20reserva.png)
+
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
+
+**3.5.3 Consultar reservas**
+
+![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Consultar%20reservas.png)
 
 -------------------------------------HACER DESCRIPCIÓN-----------------------------------
 
