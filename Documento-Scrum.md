@@ -31,11 +31,12 @@ Las historias de usuario que se plantean son las siguientes:
 -	Diseñar viaje.
 -	Modificar viaje.
 -	Cancelar viaje.
--	Consultar viaje
+-	Consultar viaje (al final no se ha implementado).
 
 -	Realizar reserva.
 -	Consultar mis reservas.
 -	Cancelar reserva.
+
 ## 3. SPRINT REVIEWS
 
 Sprint 2 29/03/22
@@ -50,9 +51,13 @@ Tenemos que añadir un nuevo patrón de diseño y terminar de implementar el pat
 Cambiar el repositorio GitHub a privado.
 Acabar tanto el documento uml, como el documento scrum.
 
+Sprint FINAL 03/05/22
+
+A medida que hemos ido realizando sprints, hemos mejorado la forma del proyecto, ya que tratábamos de superar los problemas que nos surgían al intentar implementar en código lo que habíamos estado diseñando anteriormente.
+
 ## 4. SPRINT RETROSPECTIVES
 
-Debemos de realizar más reuniones, para que todo el equipo sepa exactamente lo que tiene que hacer en cada momento y así avanzar de forma más eficiente y ser más productivos.
+--------------------------------HACER--------------------------------
 
 ## 5. SPRINT PLANNINGS
 
@@ -65,7 +70,13 @@ Sprint 3 19/04/22
 Empezaremos por terminar el código (la parte del gestor), así como implementar los dos patrones de diseño que debemos añadir (el observer y otro que aún tenemos que decidir).
 Una vez tengamos el código terminado, completaremos los documentos UML y de diseño.
 
+Sprint FINAL 03/05/22
+
+Al ser la última entrega no hay más sprint plannings que realizar.
+
 ## 6. PRODUCT BACKLOG
+
+----------------------EXPLICAR CÓMO HAN IDO CAMBIANDO LAS HISTORIAS DE USUARIO DEL PROYECTO (LAS QUE HEMOS METIDO,ELIMINADO...)-----------
 
 https://miro.com/app/board/uXjVOIh98J4=/?invite_link_id=841647936847
 
@@ -79,6 +90,10 @@ Sprint 3 19/04/22
 
 Vamos a avanzar en el código todo lo que podamos, hasta dejarlo casi terminado. Por lo que nos centraremos en el MVC y en la interfaz del mismo, así como en sus funcionalidades.
 
+Sprint FINAL 03/05/22
+
+Terminaremos las funcionalidades que quedan por implementar en el programa, así como los patrones que nos quedaron pendientes en la anterior entrega. En cuanto al documento UML, terminaremos los diagramas de secuencias de las historias de usuario que faltaban por introducir. Además añadiremos distintos diagramas de clases para cada subsistema del proyecto. 
+
 ## 8.DESCRIPCIÓN TRABAJO DE LOS MIEMBRO DEL EQUIPO
 
-Como en este sprint  nos hemos centrado en el código, hemos ido haciendo diferentes commits en GitHub, con los cambios y nuevas funcionalidades que íbamos implementando en el código del programa.
+Hemos ido haciendo una serie de commits en GitHub, con los cambios y nuevas funcionalidades que íbamos implementando en el código del programa, además de ir introduciendo los patrones que quedaban pendientes, tanto en el código como en los diagramas.
