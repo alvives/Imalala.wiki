@@ -78,19 +78,19 @@ Al igual que en la gestión de transportes, la gestión de alojamientos también
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/DiagramaSecuenciaAnadirAlojamiento%20-%20DSecAnadirAlojamiento.png)
 
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
+La función añadir alojamiento te permite añadir a la lista, un alojamiento determinado. Para ello el gestor introducirá los datos correspondientes del alojamiento (id, capacidad, dirección, nombre del hotel y ciudad). Si se deja algún campo vacío, el sistema te notificará con un mensaje de error. Para guardar el nuevo alojamiento es necesario pulsar el botón "Añadir alojamiento".
 
 **3.3.2 Eliminar alojamiento**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/DiagramaEliminarAnadirAlojamiento%20-%20DSecEliminarAlojamiento.png)
 
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
+Dada una lista de alojamientos, te permite seleccionar el que queremos suprimir y se elimina de la lista. Puedes seleccionarlo en la propia tabla pulsando sobre él o bien, seleccionando el alojamiento que se desea suprimir en el desplegable. Para eliminarlo definitivamente, hay que pulsar el botón "Eliminar", y en caso contrario, el botón "Atrás" para volver al menú de gestión de alojamientos. 
 
 **3.3.3 Modificar alojamiento**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/DiagramaSecuenciaModificarAlojamiento%20-%20DSecModificarAlojamiento.png)
 
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
+Si lo desea, el gestor puede modificar la información de algunos datos de los alojamientos guardados. Para ello, necesita proporcionar el id del alojamiento del que se quiere modificar la información. Hay que tener en cuenta que ningún campo puede estar vacío, y que por lo tanto, en el caso de que no se quieran modificar todos los datos y sólo sean uno o varios en concreto, se debe rellenar la información en los campos que se quieran mantener iguales, con la misma proporcionada anteriormente en estos. En caso de que los campos estén vacíos o el id introducido no coincida con ninguno de la lista, se mostrará mensaje de error. 
 
 ### 3.4 Gestión de viajes
 
