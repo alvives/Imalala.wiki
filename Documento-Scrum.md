@@ -57,7 +57,7 @@ A medida que hemos ido realizando sprints, hemos mejorado la forma del proyecto,
 
 ## 4. SPRINT RETROSPECTIVES
 
---------------------------------HACER--------------------------------
+En los primeros sprints no nos organizamos muy bien, ya que no teníamos muy claro cómo debíamos enfocar el proyecto. Pero a partir del segundo sprint intentamos hacer grandes avances en el código, cada miembro del grupo iba incluyendo nuevas funcionalidades hasta que conseguimos implementarlas todas las que queríamos en un principio. Por tanto creemos que nuestra productividad ha ido aumentando con el paso de los sprints.
 
 ## 5. SPRINT PLANNINGS
 
