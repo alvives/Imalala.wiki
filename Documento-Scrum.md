@@ -51,16 +51,20 @@ Sprint 3 19/04/22
 Tenemos que añadir un nuevo patrón de diseño y terminar de implementar el patrón Observer y su respectiva documentación. Terminar todas las funcionalidades del gestor.
 Cambiar el repositorio GitHub a privado.
 Acabar tanto el documento UML, como el documento Scrum.
+Crear tags y releases
 
 Sprint FINAL 03/05/22
 
 A medida que hemos ido realizando sprints, hemos mejorado la forma del proyecto, ya que tratábamos de superar los problemas que nos surgían al intentar implementar en código lo que habíamos estado diseñando anteriormente.
 Hemos dejado finalmente el repositorio GitHub en público pues si lo cambiábamos a privado la Wiki, donde están los documentos Scrum y diseño UML del proyecto, dejaban de ser visibles.
 El nuevo patrón de diseño que hemos incluido finalmente ha sido el de Strategy.
+Se ha credo un tag con la versión final del proyecto y un realease sobre el sprint final.
 
 ## 4. SPRINT RETROSPECTIVES
 
-En los primeros sprints no nos organizamos muy bien, ya que no teníamos muy claro cómo debíamos enfocar el proyecto. Pero a partir del segundo sprint intentamos hacer grandes avances en el código, cada miembro del grupo iba incluyendo nuevas funcionalidades hasta que conseguimos implementarlas todas las que queríamos en un principio. Por tanto creemos que nuestra productividad ha ido aumentando con el paso de los sprints.
+En el primer sprint no nos organizamos muy bien, ya que no teníamos muy claro cómo debíamos enfocar el proyecto. Pero a partir del segundo sprint intentamos hacer grandes avances en el código, cada miembro del grupo iba incluyendo nuevas funcionalidades hasta que conseguimos implementarlas todas las que queríamos en un principio. Por tanto creemos que nuestra productividad ha ido aumentando con el paso de los sprints.
+
+Consideramos que en general hemos hecho bastante bien el trabajo y estamos satisfechos con el fruto de nuestros esfuerzo. Es cierto que al principio del proyecto no hemos empezado muy bien y deberíamos haber pedido una tutoría a la profesora para preguntar las dudas, pero hemos sabido corregir los errores y seguir adelante. Durante los primeros sprints también nos hemos fijado que nos faltaba comunicación entre los miembros, así que hemos realizados más reuniones online en horas fuera de clase para distribuirnos mejor el trabajo y planear lo que deberíamos hacer para la siguiente entrega. 
 
 ## 5. SPRINT PLANNINGS
 
@@ -104,3 +108,5 @@ Terminaremos las funcionalidades que quedan por implementar en el programa, así
 ## 8.DESCRIPCIÓN TRABAJO DE LOS MIEMBRO DEL EQUIPO
 
 Hemos ido haciendo una serie de commits en GitHub, con los cambios y nuevas funcionalidades que íbamos implementando en el código del programa, además de ir introduciendo los patrones que quedaban pendientes, tanto en el código como en los diagramas.
+
+En la entrega final hemos completado la documentación Scrum y UML y terminado las funcionalidades y la parte del código que nos quedaba entre todos.
