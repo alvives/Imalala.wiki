@@ -40,37 +40,37 @@ Para registrarse, al pulsar el botón "Registrarse", el usuario tendrá que intr
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Modificar%20informaci%C3%B3n%20usuario.png)
 
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
+Una vez se haya registrado el usuario y haya introducido sus datos, es posible modificar algunos de ellos si lo desea. Para ello tendrá que pulsar el botón "Modificar mis datos". Le aparecerá una pantalla con los 3 campos que tiene posibilidad de modificar (Id, contraseña y teléfono). Una vez pulse el botón "Confirmar cambios" en la esquina inferior derecha, los cambios se habrán efectuado y guardado.
 
 **3.1.4 Dar de baja al usuario**
 
 ![]( https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Dar%20de%20baja%20al%20usuario.png)
 
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
+Esta función permite eliminar al usuario con el que se ha iniciado sesión de la aplicación. Una vez dado de baja, se eliminará de la Base de Datos y no tendrá más acceso a la aplicación. Si quiere volver a acceder, tendrá que registrarse de nuevo.
 
 ### 3.2 Gestión de transportes
+
+La gestión de los transportes es tarea del gestor y por lo tanto, solo podrá tener acceso a estas funciones si se inicia sesión como tal. Estas funciones te permiten añadir, modificar o eliminar transportes de la lista de transportes.
 
 **3.2.1 Añadir transporte.**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/A%C3%B1adir%20transporte.png)
 
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
+La función añadir transporte te permite añadir a la lista, un transporte determinado. Te da opción a elegir entre barco o avión, una vez seleccionado, el gestor tendrá que introducir el id y la capacidad del transporte deseado. 
 
 **3.2.2 Modificar transporte**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Modificar%20transporte.png)
 
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
+Te permite modificar la capacidad del transporte que desees. Para ello, hay que introducir el id del transporte en concreto e introducir la nueva capacidad. En caso de que los campos estén vacíos o el id introducido no coincida con ninguno de la lista, se mostrará mensaje de error. 
 
 **3.2.3 Dar de baja transporte**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Dar%20de%20baja%20transporte.png)
 
--------------------------------------HACER DESCRIPCIÓN-----------------------------------
+Dada una lista de transportes, te permite seleccionar el que queremos suprimir y se elimina de la lista.
 
 ### 3.3 Gestión de alojamientos
-
-**3.3.1 Añadir alojamiento**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/DiagramaSecuenciaAnadirAlojamiento%20-%20DSecAnadirAlojamiento.png)
 
