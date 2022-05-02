@@ -34,13 +34,19 @@ Para realizar el inicio de sesión en nuestro programa, comprobamos que el id de
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Registrar%20usuario.png)
 
+Para registrarse, al pulsar el botón "Registrarse", el usuario tendrá que introducir los campos que se le piden en un formulario y en caso de que no deje ninguno vacío y que no haya ningún usuario con el mismo id, ese nuevo usuario se guardará en la lista de usuarios, en caso contrario se mostrará un mensaje de error al proceder al registro.
+
 **3.1.3 Modificar información de usuario**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Modificar%20informaci%C3%B3n%20usuario.png)
 
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
+
 **3.1.4 Dar de baja al usuario**
 
 ![]( https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Dar%20de%20baja%20al%20usuario.png)
+
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
 
 ### 3.2 Gestión de transportes
 
@@ -48,13 +54,19 @@ Para realizar el inicio de sesión en nuestro programa, comprobamos que el id de
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/A%C3%B1adir%20transporte.png)
 
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
+
 **3.2.2 Modificar transporte**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Modificar%20transporte.png)
 
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
+
 **3.2.3 Dar de baja transporte**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Dar%20de%20baja%20transporte.png)
+
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
 
 ### 3.3 Gestión de viajes
 
@@ -62,17 +74,25 @@ Para realizar el inicio de sesión en nuestro programa, comprobamos que el id de
 
 ![](  https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Dise%C3%B1ar%20viaje.png)
 
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
+
 **3.3.2 Modificar viaje**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Modificar%20viaje.png)
+
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
 
 **3.3.3 Eliminar viaje**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Eliminar%20viaje.png)
 
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
+
 **3.3.4 Consultar viaje**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Consultar%20viaje.png)
+
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
 
 ### 3.4 Gestión de reservas
 
@@ -80,13 +100,19 @@ Para realizar el inicio de sesión en nuestro programa, comprobamos que el id de
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Reservar%20viaje.png)
 
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
+
 **3.4.2 Eliminar reserva**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Cancelar%20reserva.png)
 
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
+
 **3.4.3 Consultar reservas**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/Consultar%20reservas.png)
+
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
 
 ### 3.5 Gestión de alojamientos
 
@@ -94,13 +120,19 @@ Para realizar el inicio de sesión en nuestro programa, comprobamos que el id de
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/DiagramaSecuenciaAnadirAlojamiento%20-%20DSecAnadirAlojamiento.png)
 
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
+
 **3.5.2 Eliminar alojamiento**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/DiagramaEliminarAnadirAlojamiento%20-%20DSecEliminarAlojamiento.png)
 
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
+
 **3.5.3 Modificar alojamiento**
 
 ![](https://github.com/alvives/Imalala/blob/main/Diagrama%20de%20secuencias/DiagramaSecuenciaModificarAlojamiento%20-%20DSecModificarAlojamiento.png)
+
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
 
 ## 4. DIAGRAMAS DE CLASES DE LOS SUBSISTEMAS
 
@@ -138,7 +170,9 @@ Una reserva tiene un único id, el usuario que la realizó, el viaje al que est�
 
 **5.1 Patrón Observer**
 
+-------------------------------------INSERTAR DIAGRAMA-----------------------------------
 
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
 
 **5.2 Patrón Estrategia**
 
@@ -148,5 +182,8 @@ Para implementar el patrón estrategia, hemos añadido una interfaz EstrategiaPr
 
 **5.3 Patrón Singleton**
 
+-------------------------------------INSERTAR DIAGRAMA-----------------------------------
+
+-------------------------------------HACER DESCRIPCIÓN-----------------------------------
 
 
