@@ -32,7 +32,7 @@ Las historias de usuario que se plantean son las siguientes:
 -	Diseñar viaje.
 -	Modificar viaje.
 -	Cancelar viaje.
--	Consultar viaje (al final no se ha implementado).
+-	Consultar viaje.
 
 -	Realizar reserva.
 -	Consultar mis reservas.
