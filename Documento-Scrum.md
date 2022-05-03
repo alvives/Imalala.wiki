@@ -51,7 +51,7 @@ Sprint 3 19/04/22
 Tenemos que añadir un nuevo patrón de diseño y terminar de implementar el patrón Observer y su respectiva documentación. Terminar todas las funcionalidades del gestor.
 Cambiar el repositorio GitHub a privado.
 Acabar tanto el documento UML, como el documento Scrum.
-Crear tags y releases
+Crear tags y releases.
 
 Sprint FINAL 03/05/22
 
@@ -110,3 +110,23 @@ Terminaremos las funcionalidades que quedan por implementar en el programa, así
 Hemos ido haciendo una serie de commits en GitHub, con los cambios y nuevas funcionalidades que íbamos implementando en el código del programa, además de ir introduciendo los patrones que quedaban pendientes, tanto en el código como en los diagramas.
 
 En la entrega final hemos completado la documentación Scrum y UML y terminado las funcionalidades y la parte del código que nos quedaba entre todos.
+
+David Rodríguez: Implementación del modelo vista controlador, (las clases modelo, controlador y una serie de vistas), las funciones de la gestión de usuarios. Implementación del patrón Singleton y Estrategia. Y la vinculación con la base de datos (en txts). Y algunos tests junit.
+Diagramas de secuencias de modificar transporte y los de gestión de reservas (añadir reserva, consultar reservas y eliminar reserva).
+Y he participado en realizar los diagramas de clases del documento uml. 
+
+Alonso Vives: Implementación de las vistas de transportes (clases TModelTransportes, VistaEliminarTransporte...) y, junto con David, las de alojamientos y viajes, y la implementación del patrón observer. En el UML, la elaboración del diagrama de dominio, de los diagramas de clases de cada subsistema (junto con david y teresa) y de los diagramas de secuencia de transportes, además del diagrama del patrón observer. En el Scrum, el diseño de las historias de usuario y la organización del trabajo de cada miembro del equipo.
+
+Isabella Romano: Creado las Tarjetas de historias de usuarios, implementado clase Consultar viajes y Modificar transportes. Realizado el Diagrama de secuencia de consultar viaje, elaborado las descripciones de clases en el documento UML y elegido qué patrón implementar (Patrón Estrategia low-cost y vip).
+
+Jing Sun: Crear el botón diseñar viajes, hacer algunos tests, organizar la carpeta y el botón  de gestión de viajes, en cuanto a los diagramas se ha realizado el diagrama de usuario. Ayudar a hacer el diagrama de clase, mapa de Kanban, corregir algunos errores de la práctica y añadir algunas mejoras.
+
+Rouyi Wang: Diagrama de clases de los subsistemas, diagrama de secuencia de modificar viaje, diagrama patrón de diseño Singleton, wiki del GitHub, tags, parte código reservar viaje y diseño de los botones gestión alojamiento y transportes, mapa de historia de usuario y cambio de algunos errores.
+
+Chaoran Zheng: Creación de 2 clases：view8（eliminarViajes）y una clase con modelo de tablas para view8，revision y corrección de una parte del código，mapa de Kanban（juntos con Sishi），diagrama de clase（modificar usuario).
+
+Xinxiang Zhu: Implementación de la clase Views7 (cancelar reservas) , creación del modelo de las tablas para el view, también ha implementado el panel de bienvenida, la clase de fondo para los paneles y correcciones de algunos  erros. Se ha separado las distintas clases en los packages. Diagrama de secuencia de dar de baja de usuario.
+
+Sishi Chen: Crear el mapa de Kanban, ayudar a hacer el mapa de historias de usuarios, crear el diagrama de dominio  de añadir transporte, creación de clases como modificarViajeView1 para la funcionalidad de modificar viajes, diagrama de clase de añadir transporte, corrección de una parte de código y algunos tests.
+
+Pablo Matarranz: Diagrama de secuencia dar de baja transporte.
